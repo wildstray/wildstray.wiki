@@ -5,6 +5,7 @@ This is a collections of **Proxmox** snippets. **Proxmox** is a great virtualiza
 ## Snippets on the web
 
 * [How to Use Proxmox VE (PVE) firewall. Basics about PVE firewall](https://dannyda.com/2021/10/10/how-to-use-proxmox-ve-pve-firewall-ipset-alias-security-group-etc-basics-about-pve-firewall/)
+* [Awesome Proxmox VE](https://github.com/Corsinvest/awesome-proxmox-ve)
 * [Dark theme for pre-7.4 versions (for 7.4+ it's native)](https://github.com/Weilbyte/PVEDiscordDark)
 
 ## My snippets
